@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "DRIFTER",
+    "slug": "azyl-mobile",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "scheme": "azyl",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.azyl.drifter"
+    },
+    "android": {
+      "package": "com.azyl.drifter"
+    },
+    "newArchEnabled": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "azyl",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter './apps/api' dev & bun run --filter './apps/web' dev",
+    "dev:api": "bun run --filter './apps/api' dev",
+    "dev:web": "bun run --filter './apps/web' dev",
+    "dev:mobile": "bun run --filter './apps/mobile' dev",
+    "build": "bun run --filter './packages/db' build && bun run --filter './apps/api' build && bun run --filter './apps/web' build",
+    "db:generate": "bun --env-file=.env run --filter './packages/db' db:generate",
+    "db:migrate": "bun --env-file=.env run --filter './packages/db' db:migrate",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "@sinclair/typebox": "^0.34.15"
+  }
+}

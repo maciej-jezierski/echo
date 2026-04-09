@@ -1,0 +1,30 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+*.local
+
+# Lockfile (bun)
+bun.lock
+
+# Drizzle migrations output
+packages/db/drizzle/
+
+# Storage
+storage/
+
+# Expo
+.expo/
+
+# iOS — tracked by apps/mobile/ios/.gitignore for Pods/, build/, etc.
+# Android — will get its own .gitignore after expo prebuild --platform android
+apps/mobile/ios/Podfile.lock
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

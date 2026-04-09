@@ -1,0 +1,22 @@
+{
+  "name": "@azyl/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --target=bun --outdir=dist --sourcemap=external",
+    "start": "bun run dist/index.js",
+    "start:dev": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@azyl/db": "workspace:*",
+    "better-auth": "^1.6.0",
+    "elysia": "^1.4.0",
+    "neverthrow": "^8.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

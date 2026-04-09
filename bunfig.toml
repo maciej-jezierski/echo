@@ -1,0 +1,4 @@
+[install]
+# Hoisted linker required for Metro bundler compatibility.
+# Metro cannot resolve Bun's default isolated linker paths (.bun/package@version/node_modules/).
+linker = "hoisted"
